@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="title" class="text-center">Job Satisfaction</h1>
+        <p id="description" class="text-center description">Explain how you would like your workplace to be.</p>
+
+        <form id="survey-form" method="POST" action="#">
+            <fieldset>
+                <div class="form-group">
+                    <label id="name-label" for="name">Your name here:
+                    </label>
+                    <input   pattern="[A-Za-z\s]{1,50}" class="form-control" required placeholder="John Doe" id="name" name="name" type="text">
+
+                </div>
+                <div class="form-group">
+                    <label id="email-label" for="email">Your email here:
+                    </label>
+                    <input class="form-control" required placeholder="JohnDoe@gmail.com" id="email" name="email" type="email">
+
+                </div>
+                
+                <div class="form-group">
+                    <label id="number-label" for="number">Your phone number here:
+                    </label>
+                    <input  pattern="[0-9+\-\s]{10,18}"  class="form-control" required placeholder="+1-245 294 ..." id="number" name="number" type="number" min="1000000000" max="999999999999999999">
+
+                </div>
+                
+                <div class="form-group">
+                    <label id="field-label" for="dropdown">Choose your industry of interest:</label>
+                    <select class="form-control" required name="field" id="dropdown">
+                        <option value="">--Please choose an option--</option>
+                        <option value="engineering">Engineering</option>
+                        <option value="astronomy">Astronomy</option>
+                        <option value="business">Business</option>
+                        <option value="arts">Arts</option>
+                        <option value="politics">Politics</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <p>Employment Status:</p>
+                    <label for="employment">
+                        <input class="inut-checkbox-radio" required  id="employment" type="radio" name="employment" value="employed">
+                        I am employed
+                    </label>
+                    <label for="unemployment">
+                        <input class="inut-checkbox-radio" required class="inline" id="unemployment" type="radio" name="employment" value="unemployed">
+                        I am looking
+
+                    </label>
+
+                </div>
+                
+                <div class="form-group">
+                    <p> Choose your experience(s):</p>
+                    <label for="entrepreneur">
+                    </label>
+                    <input class="inut-checkbox-radio" type="checkbox" id="entrepreneur" name="experience" value="entrepreneur"> Entrepreneurship
+
+                    <label for="freelance">
+                    </label>
+                    <input class="inut-checkbox-radio" type="checkbox" id="freelance" name="experience" value="freelancer"> Freelancer
+
+                    <label for="employed-exp">
+                    </label>
+                    <input class="inut-checkbox-radio" type="checkbox" id="employed-exp" name="experience" value="employed"> Employed
+
+                    <label for="internships">
+                    </label>
+                    <input class="inut-checkbox-radio" type="checkbox" id="internships" name="experience" value="internships"> Internships
+
+                </div>
+
+                <div class="form-group">
+                    <label for="comments">Tell us about your dream workstyle:</label>
+                    <textarea class="form-control" id="comments" name="comments" placeholder="Describe your ideal work environment..."></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <button type="submit" id="submit" class="submit-button "> Submit</button>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+    
+  
+</body>
+</html>

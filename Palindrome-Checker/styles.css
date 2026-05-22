@@ -1,0 +1,82 @@
+.hidden{
+    display: none;
+}
+.result{
+    color: black;
+    word-wrap: break-word;
+    min-height: 50px;
+    overflow: auto;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: darkcyan;
+    color: antiquewhite;
+
+}
+main{
+    display: block;
+    unicode-bidi: isolate;
+}
+/* *{
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+} */
+.palindrome-div{
+    width: min(100vw, 450px);
+    min-height: 100px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    margin: 10px 0;
+    background-color: rgb(47, 121, 191);
+    box-shadow: 0 6px 6px purple;
+}
+input:not([type='image' i],[type='file' i], [type='range' i],[type='checkbox' i],[type='radio' i]){
+    overflow-clip-margin: 0px !important;;
+    overflow: clip !important;
+}
+
+input[type='text' i]{
+    padding-block: 1px;
+    padding-inline: 2px;
+}
+.palindrome-input{
+    width: min(100vw, 450px);
+    font-size: 1.3rem;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+button{
+    appearance: auto;
+}
+.palindrome-btn{
+    width: 90px;
+    padding: 20px;
+    cursor: pointer;
+
+}
+/* ----------------------------------------*/
+/**
+.check-btn
+.txt-input
+.result
+ 

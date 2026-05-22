@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<head></head>
+<body>
+    <div>
+        <button onclick="
+            const machineChoice = pickComputerMove();
+            
+            let result = '';
+            if (machineChoice === 'Rock'){result='tie'}else if (machineChoice === 'Paper' ){result='lose'}else{result='win'}
+
+            alert(`machine chose ${machineChoice} so you ${result}`);
+            machineChoice = '';
+            ">Rock</button>
+        
+        <button onclick="
+            
+
+            let result = '';
+            if (machineChoice === 'Rock'){result='lose'}else if (machineChoice === 'Paper' ){result='tie'}else{result='win'}
+
+            alert(`machine chose ${machineChoice} so you ${result}`);
+            machineChoice = '';
+            ">Paper</button>
+        
+        <button onclick="
+            
+
+            let result = '';
+            if (machineChoice === 'Rock'){result='lose'}else if (machineChoice === 'Paper' ){result='lose'}else{result='tie'}
+
+            alert(`machine chose ${machineChoice} so you ${result}`);
+            machineChoice = '';
+            ">Scisors</button>
+
+
+    </div>
+    <script>
+        
+        function pickComputerMove(){
+            const randomNumber = Math.random();
+            
+            if( randomNumber>0 && randomNumber<1/3){machineChoice = 'Rock';}else if(randomNumber>1/3 && randomNumber<2/3){machineChoice = 'Paper'}else{machineChoice = 'Scisors'};
+            return machineChoice = '';
+            
+        }
+    </script>
+</body>
